@@ -1,0 +1,291 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Open Sans", sans-serif;
+}
+header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+header div {
+  display: flex;
+  gap: 20px;
+  padding: 15px;
+}
+.fa-angle-down {
+  display: none !important;
+}
+.section1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 160px;
+  padding: 50px;
+}
+.section1 aside h1 {
+  font-family: "Dela Gothic One", sans-serif;
+  font-size: 56px;
+}
+.section1 aside {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.col {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap: 20px;
+}
+.col nav {
+  display: flex;
+  gap: 20px;
+  padding: 10px 0;
+}
+.col nav input , .cl input{
+  padding: 5px 100px 5px 25px;
+  outline: none;
+}
+.col button {
+  padding: 5px;
+  font-size: 18px;
+  background-color: #3d68e1;
+  border: none;
+  border-radius: 5px;
+  color: white;
+}
+.section2 {
+  background-color: #f5f7f8;
+  padding: 50px;
+}
+.section2 div {
+  display: flex;
+  align-items: center;
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+  flex-direction: column;
+  gap: 5px;
+}
+.section2 h1 {
+  font-size: 40px;
+}
+.blue {
+  background-color: #99b5eb;
+  padding: 0 10px;
+  border-radius: 50px;
+}
+.green {
+  background-color: #99c2a5;
+  padding: 0 10px;
+  border-radius: 50px;
+}
+.yellow {
+  background-color: #f9e78a;
+  padding: 0 10px;
+  border-radius: 50px;
+}
+.section3 {
+  text-align: center;
+  background-color: #99b5eb;
+  padding: 75px 0;
+}
+.section3 div {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  max-width: 1200px;
+  margin: auto;
+}
+.section3 h1 {
+  font-family: "Dela Gothic One", sans-serif;
+  font-size: 48px;
+  width: 850px;
+}
+.section3 h3 {
+  font-size: 30px;
+  width: 850px;
+  font-weight: 400;
+}
+.comp {
+  display: none;
+}
+.section4 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 1200px;
+  margin: auto;
+  padding: 100px 0;
+  gap: 20px;
+}
+.section4 .avatars {
+  display: flex;
+  align-items: stretch;
+  gap: 50px;
+}
+.avatars div {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  border: 1px solid black;
+  border-radius: 10px;
+}
+.avatars .avatar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.avatar nav {
+  display: flex;
+  flex-direction: column;
+}
+.section4 h1 , .plus{
+  font-family: "Dela Gothic One", sans-serif;
+}
+.section5 h1 , .plus{
+  font-weight: 600;
+}
+.section5{
+  display: flex;
+  flex-direction: column;
+  max-width: 1200px;
+  margin: auto;
+  align-items: center;
+  gap: 50px;
+  padding: 50px 0;
+}
+.tag nav{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.tag{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+footer{
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  max-width: 1200px;
+  margin: auto;
+  padding: 50px 0 25px;
+  gap: 50px;
+}
+footer .h1{
+  font-family: "Dela Gothic One", sans-serif;
+}
+footer h1{
+  font-weight: 400;
+}
+footer div{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.cl{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+footer .zakaz{
+  width: 580px;
+  text-align: center;
+  margin-left: 180px;
+  padding: 7px ;
+  background-color: #3d68e1;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 500px) {
+  header div {
+    display: none !important;
+  }
+  .fa-angle-down {
+    display: inline !important;
+  }
+  header {
+    justify-content: space-between;
+    padding: 10px;
+  }
+  .none {
+    display: none;
+  }
+  .col nav {
+    flex-direction: column;
+  }
+  .section1 aside h1 {
+    font-size: 31px;
+  }
+  .section1 aside h2 {
+    font-size: 16px !important;
+  }
+  .section2 h1 {
+    font-size: 20px;
+  }
+  .section3 h1 {
+    font-size: 28px;
+    width: 330px;
+  }
+  .section3 h3 {
+    font-size: 16px;
+    width: 330px;
+  }
+  .comp {
+    display: inline;
+  }
+  .avatars{
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+  .section4{
+    padding: 10px;
+  }
+  .section4 h1 , .section4 h2{
+    text-align: center;
+  }
+  .section5{
+    padding: 20px;
+  }
+  .section5 h1{
+    font-size: 20px;
+  }
+  .cl{
+    flex-direction: column;
+  }
+  footer{
+    padding: 20px;
+  }
+  footer .zakaz{
+    width: 285px;
+    margin-left: 32px;
+  }
+}
